@@ -1,0 +1,2 @@
+bugfix:
+  - I've added the PR URL to the changelog fragment. (https://github.com/ansible-collections/community.general/pull/13694)
